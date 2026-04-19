@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Stable Master - Horse Details</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#ebdcb9",
+                        "surface-container-highest": "#ebdcb9",
+                        "on-tertiary": "#fff0e7",
+                        "surface-tint": "#256900",
+                        "secondary-container": "#ffc5a5",
+                        "error": "#b02500",
+                        "on-background": "#352e1c",
+                        "tertiary-dim": "#7b4003",
+                        "inverse-on-surface": "#a79c84",
+                        "tertiary-fixed-dim": "#ef9e5d",
+                        "on-primary": "#d5ffbb",
+                        "inverse-primary": "#99f070",
+                        "secondary-dim": "#803d0a",
+                        "error-container": "#f95630",
+                        "on-secondary-fixed-variant": "#813e0b",
+                        "secondary-fixed": "#ffc5a5",
+                        "outline-variant": "#b7ac94",
+                        "surface-container-low": "#fdefd2",
+                        "tertiary-container": "#ffab69",
+                        "outline": "#7f7660",
+                        "surface-container": "#f5e7c8",
+                        "on-primary-fixed": "#154300",
+                        "surface-bright": "#fff5e5",
+                        "primary-fixed": "#99f070",
+                        "on-surface": "#352e1c",
+                        "on-error-container": "#520c00",
+                        "inverse-surface": "#130e02",
+                        "background": "#fff5e5",
+                        "surface-dim": "#e3d3af",
+                        "surface": "#fff5e5",
+                        "on-tertiary-fixed-variant": "#6a3500",
+                        "primary-dim": "#1f5c00",
+                        "on-tertiary-container": "#5d2e00",
+                        "on-secondary-fixed": "#582500",
+                        "tertiary": "#8a4b11",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-container": "#1e5800",
+                        "surface-container-high": "#f0e1c1",
+                        "on-primary-fixed-variant": "#226300",
+                        "secondary-fixed-dim": "#ffb285",
+                        "on-tertiary-fixed": "#3e1d00",
+                        "error-dim": "#b92902",
+                        "on-secondary-container": "#763502",
+                        "primary": "#256900",
+                        "tertiary-fixed": "#ffab69",
+                        "secondary": "#8f4816",
+                        "primary-fixed-dim": "#8ce164",
+                        "on-secondary": "#fff0e9",
+                        "primary-container": "#99f070",
+                        "on-surface-variant": "#635b46",
+                        "on-error": "#ffefec"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "fontFamily": {
+                        "headline": ["Epilogue"],
+                        "body": ["Be Vietnam Pro"],
+                        "label": ["Epilogue"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.pixel-dotted-border {
+    border-image: radial-gradient(#b7ac94 2px, transparent 2px) 0 0 100% 0/0 0 4px 0 repeat
+    }
+.wood-texture {
+    background-image: linear-gradient(45deg, #ebdcb9 25%, transparent 25%), linear-gradient(-45deg, #ebdcb9 25%, transparent 25%), linear-gradient(45deg, transparent 75%, #ebdcb9 75%), linear-gradient(-45deg, transparent 75%, #ebdcb9 75%);
+    background-size: 4px 4px;
+    background-color: #f0e1c1
+    }
+.paper-grain {
+    background-color: #fdefd2;
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuBAccLjNa3BNll2fQtZuAmqiuEXtyg5T1Fz-Gyy4ZtVlbtECjFmq1034RX863VcnlZVqwEz2ppqj4dcasLPvVPFh1nlJQnP7NnymMCi9hpZ_KMKqaxI0Mt5l4HRyWRTdlFFBhJJP3V_r60MmxwpCd31Dfn6O7Nnv16nbJ8zh501u47GebIb7mZhDB0jcquPhU0Eu-uLnRoZlGvET7XtKBWuAt9MawIqrfSjo2JNGh7MBODOR0GkCyp6NmuicQD243GSEkZnwunFFG7B)
+    }</style>
+</head>
+<body class="bg-background text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 right-0 z-50 bg-[#fdefd2] dark:bg-[#2c2619] border-b-4 border-dotted border-[#b7ac94]/20 px-6 py-4 flex justify-between items-center w-full">
+<div class="text-2xl font-black text-[#352e1c] dark:text-[#f0e1c1] font-['Epilogue']">Stable Master</div>
+<div class="flex items-center gap-6">
+<button class="material-symbols-outlined text-[#256900] dark:text-[#99f070] hover:bg-[#ebdcb9] transition-all p-2 rounded-sm" data-icon="payments">payments</button>
+<button class="material-symbols-outlined text-[#256900] dark:text-[#99f070] hover:bg-[#ebdcb9] transition-all p-2 rounded-sm" data-icon="bolt">bolt</button>
+<button class="material-symbols-outlined text-[#256900] dark:text-[#99f070] hover:bg-[#ebdcb9] transition-all p-2 rounded-sm" data-icon="settings">settings</button>
+</div>
+</header>
+<!-- SideNavBar -->
+<aside class="hidden md:flex flex-col h-screen w-72 fixed left-0 top-0 border-r-4 border-dotted border-[#b7ac94]/20 bg-[#fff5e5] dark:bg-[#1a160f] py-8 pt-24 z-40">
+<div class="px-6 mb-8 flex items-center gap-4">
+<div class="w-12 h-12 rounded-sm bg-surface-container-highest overflow-hidden">
+<img alt="Ranch Owner" class="w-full h-full object-cover" data-alt="Pixel art style portrait of a seasoned ranch owner with a straw hat and gentle eyes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCp-YZ7MzMtItQ9YGKiZOGHOZsFNxJD4wc4vstNewo0T9tumPlkJtVlmeKK_8JEOjQ7ewzX6Z6AdHH64l-1puROpi-VSBECq6K4gXeSdLLEVOITSwmRAjxZLrdgAGeQYavB0wWpmzPDiRQzBIZ4HzsVPjWvDSPqBSFfM9tWKqLPWeQoLHiC7eTereMHdoKAR8c253dIWGOdYJ9ua73H95MbRR5wRzJbw7mZcX0JgDloR9SVjsjkqFlgS09CGoktcdbOysezNoiPHNyf"/>
+</div>
+<div>
+<h2 class="font-headline font-black text-[#352e1c] text-lg uppercase leading-none">Green Valley</h2>
+<p class="font-label text-[10px] tracking-[0.1em] text-on-surface-variant uppercase mt-1">Master Breeder</p>
+</div>
+</div>
+<nav class="flex-grow">
+<!-- Active State -->
+<a class="flex items-center gap-4 bg-[#256900] text-[#d5ffbb] rounded-sm p-4 mx-4 my-1 scale-[1.02] shadow-sm font-['Epilogue'] font-bold text-sm tracking-[0.05em] uppercase transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="home_storage">home_storage</span>
+<span>Stables</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 font-['Epilogue'] font-bold text-sm tracking-[0.05em] uppercase hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="grass">grass</span>
+<span>Pasture</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 font-['Epilogue'] font-bold text-sm tracking-[0.05em] uppercase hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="storefront">storefront</span>
+<span>Market</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 font-['Epilogue'] font-bold text-sm tracking-[0.05em] uppercase hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span>Logbook</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 font-['Epilogue'] font-bold text-sm tracking-[0.05em] uppercase hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined" data-icon="emoji_events">emoji_events</span>
+<span>Trophies</span>
+</a>
+</nav>
+<div class="px-4 mt-auto">
+<button class="w-full bg-primary text-on-primary py-4 rounded-sm font-headline font-bold uppercase tracking-widest text-xs active:scale-95 transition-all">
+                Morning Chores
+            </button>
+</div>
+</aside>
+<!-- Main Content Canvas -->
+<main class="md:ml-72 pt-24 min-h-screen px-6 pb-12">
+<div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Left Column: Horse Portrait & Actions -->
+<div class="lg:col-span-8 flex flex-col gap-8">
+<!-- Hero Display -->
+<section class="relative bg-surface-container-low rounded-lg overflow-hidden border-4 border-dotted border-outline-variant/30 p-8 flex flex-col md:flex-row gap-8 items-center">
+<div class="w-full md:w-1/2 aspect-square bg-surface-container-highest rounded-sm border-b-4 border-primary/20 relative group overflow-hidden">
+<img alt="Buttermilk the Horse" class="w-full h-full object-cover grayscale-[0.2] contrast-[1.1]" data-alt="Charming pixel art representation of a tan horse with a white mane in a sunlit wooden stall" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCouELiRw6lDYoYG_jJKNXoHnQZQeKGDlYG5hXiIlIeFT46NU9UdD4WI5nQSm9DyiNfOUS78hjjHCneuYZCAoF09kDMiL_N3AGnzW0e1yhvpT-E0Joa7OryQTKEvNa569jtL9Mu_vQksEeDAf1h94DY2Wng4SEaj0x8ijKTuUpWfVm_qm1P7VdLBBjMkAHoUulwFJobIP92jMCRJOizi2fefmTGjDOTjRgX8ArKaQU2lcMimHBuFBmZXyh-WaXQdoV6rfnOhY2q6Ara"/>
+<div class="absolute inset-0 bg-gradient-to-t from-primary/20 to-transparent"></div>
+</div>
+<div class="flex-grow space-y-6">
+<div class="space-y-1">
+<span class="font-label text-[10px] tracking-widest text-primary font-bold uppercase">Stall #04</span>
+<h1 class="font-headline text-5xl font-black text-on-surface uppercase tracking-tighter">Buttermilk</h1>
+<p class="text-on-surface-variant italic">"A spirited palomino with a penchant for extra apples."</p>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="flex-1 bg-primary text-on-primary py-4 px-6 rounded-sm font-headline font-black uppercase text-sm flex items-center justify-center gap-3 active:translate-y-0.5 transition-all shadow-[0_4px_0_#1f5c00]">
+<span class="material-symbols-outlined" data-icon="restaurant">restaurant</span>
+                                Feed
+                            </button>
+<button class="flex-1 bg-secondary-container text-on-secondary-container py-4 px-6 rounded-sm font-headline font-black uppercase text-sm flex items-center justify-center gap-3 active:translate-y-0.5 transition-all shadow-[0_4px_0_#803d0a]">
+<span class="material-symbols-outlined" data-icon="content_cut">content_cut</span>
+                                Groom
+                            </button>
+</div>
+</div>
+</section>
+<!-- Stats Grid (Wooden Plank Look) -->
+<section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-high p-6 rounded-sm border-b-4 border-primary/10 wood-texture relative group">
+<div class="absolute top-2 right-2 opacity-10 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-4xl" data-icon="speed">speed</span>
+</div>
+<h3 class="font-label text-xs font-bold uppercase tracking-widest text-tertiary mb-4">Speed</h3>
+<div class="flex items-end gap-2">
+<span class="font-headline text-4xl font-black text-on-surface">08</span>
+<span class="text-on-surface-variant font-bold pb-1">/10</span>
+</div>
+<div class="mt-4 h-2 bg-surface-dim rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[80%]"></div>
+</div>
+</div>
+<div class="bg-surface-container-high p-6 rounded-sm border-b-4 border-primary/10 wood-texture relative group">
+<div class="absolute top-2 right-2 opacity-10 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-4xl" data-icon="exercise">exercise</span>
+</div>
+<h3 class="font-label text-xs font-bold uppercase tracking-widest text-tertiary mb-4">Stamina</h3>
+<div class="flex items-end gap-2">
+<span class="font-headline text-4xl font-black text-on-surface">06</span>
+<span class="text-on-surface-variant font-bold pb-1">/10</span>
+</div>
+<div class="mt-4 h-2 bg-surface-dim rounded-full overflow-hidden">
+<div class="h-full bg-secondary w-[60%]"></div>
+</div>
+</div>
+<div class="bg-surface-container-high p-6 rounded-sm border-b-4 border-primary/10 wood-texture relative group">
+<div class="absolute top-2 right-2 opacity-10 group-hover:opacity-30 transition-opacity">
+<span class="material-symbols-outlined text-4xl" data-icon="favorite">favorite</span>
+</div>
+<h3 class="font-label text-xs font-bold uppercase tracking-widest text-tertiary mb-4">Mood</h3>
+<div class="flex items-end gap-2">
+<span class="font-headline text-4xl font-black text-on-surface">JOY</span>
+</div>
+<div class="mt-4 flex gap-1">
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary" data-icon="star" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-surface-dim" data-icon="star">star</span>
+</div>
+</div>
+</section>
+<!-- Management Ledger (Paper Texture) -->
+<section class="paper-grain p-8 rounded-sm border-2 border-[#b7ac94]/40 shadow-inner">
+<div class="flex justify-between items-center mb-6 border-b-2 border-dotted border-outline-variant pb-4">
+<h2 class="font-headline font-black text-xl text-on-surface uppercase tracking-tight">Management Ledger</h2>
+<span class="font-label text-[10px] text-on-surface-variant">Update: Year 2, Summer 14</span>
+</div>
+<div class="space-y-4">
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+<span class="text-sm font-medium">Grooming Session Completed</span>
+</div>
+<span class="text-xs text-on-surface-variant">+12 XP</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="w-2 h-2 bg-secondary rounded-full"></span>
+<span class="text-sm font-medium">Organic Oats Purchased</span>
+</div>
+<span class="text-xs text-on-surface-variant">-45G</span>
+</div>
+<div class="flex justify-between items-center">
+<div class="flex items-center gap-4">
+<span class="w-2 h-2 bg-tertiary rounded-full"></span>
+<span class="text-sm font-medium">Resting in Pasture</span>
+</div>
+<span class="text-xs text-on-surface-variant">Current</span>
+</div>
+</div>
+<div class="mt-8 pt-6 border-t-2 border-dotted border-outline-variant flex justify-end">
+<button class="text-primary font-headline font-bold text-xs uppercase tracking-widest hover:underline decoration-dotted decoration-2">View Full History</button>
+</div>
+</section>
+</div>
+<!-- Right Column: Stable Mates -->
+<div class="lg:col-span-4">
+<div class="bg-surface-container rounded-lg p-6 h-full border-4 border-dotted border-outline-variant/20">
+<h2 class="font-headline font-black text-xl text-on-surface uppercase tracking-tight mb-6">Stable Mates</h2>
+<div class="space-y-4">
+<!-- Horse Card -->
+<div class="group cursor-pointer bg-surface-bright p-3 rounded-sm border-b-2 border-transparent hover:border-primary/40 transition-all flex items-center gap-4">
+<div class="w-16 h-16 rounded-sm overflow-hidden bg-surface-container-highest">
+<img alt="Storm" class="w-full h-full object-cover" data-alt="Dark grey pixel art horse with black mane looking majestic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBp4o9BH7edOuIiqk9f7mqYdUZArdoyN0HuLuCU817r8DGvsYQcbWZNHCsnvr4fDeXEaF__WHw7TtEPpZjMBIJJ5rSIJEgcgqc8yzwqwd4tSTbtni5APbbf6wOL2p6b8Py0CZ5O7W7WhXkyxkoTJc_8vISWt23e2Nmxo2M1QS6TxeTr-5ST6brBNXdRWzu5WdgSZE3dD206R0zlrKoLByPd5eiKsj8V8A9S2b7dKF_WvsmliNtX0tp10xWYJvqclGPCGtDfg3l-RzCx"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-on-surface uppercase text-sm">Storm</h4>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Fast • Restless</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="group cursor-pointer bg-surface-bright p-3 rounded-sm border-b-2 border-transparent hover:border-primary/40 transition-all flex items-center gap-4">
+<div class="w-16 h-16 rounded-sm overflow-hidden bg-surface-container-highest">
+<img alt="Biscuit" class="w-full h-full object-cover" data-alt="Light chestnut horse pixel art with curious expression in green paddock" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB-NwXRhoxvkCOgdND_-IGYTbjxuEikLM7qQhE8BtKvrufReFVmicpEJ9O04QESfk-0NsjfnetN58GuTGtLJKj0UBURHKcUCZ-g2BajCFosJ9jG0_W0xOK2PGlQTFDQ6oC4V-wrynAvsfAohl0xLVM2I8rB9oL2TbweL_3V4ey9efgmP-oDPQNmZu6YyObWKzM1mvTY7PsAfSxYzTVN0VPPUu8d9qcZDDwcp_aKWty3Yk-Z0w3b7w15k7gR7EL4pzj5ZLdwdb9T5LHK"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-on-surface uppercase text-sm">Biscuit</h4>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Hardy • Gentle</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="chevron_right">chevron_right</span>
+</div>
+<div class="group cursor-pointer bg-surface-bright p-3 rounded-sm border-b-2 border-transparent hover:border-primary/40 transition-all flex items-center gap-4">
+<div class="w-16 h-16 rounded-sm overflow-hidden bg-surface-container-highest">
+<img alt="Ebony" class="w-full h-full object-cover" data-alt="Jet black horse pixel art standing under a starry night sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4Sy18JAvxhjuUVFyQuL8OQMjPhfjPMZs54EKPO8aKIbe7x7ICjo3eF4xs-Hte8He_niP7bTo5cZRCBvSrPXZjosdc0JHF6FJxv792Sw3Yi_gTOmCyzp3U2Ig89WsSUIIWD_aalbuMJzzUNEDdOD7_5MEWcfBCgvx5DhB5RmAGWg1SnOmKM0B5kciJjNUemrjM8Y7FsA3gwb9rzENzl4LmSLmq5re3gP36O0TwASjYk13XH_7SusKShiukGSGcDWo5wWy6EHnboh-v"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-headline font-bold text-on-surface uppercase text-sm">Ebony</h4>
+<p class="text-[10px] text-on-surface-variant uppercase tracking-tighter">Elite • Calm</p>
+</div>
+<span class="material-symbols-outlined text-primary opacity-0 group-hover:opacity-100 transition-opacity" data-icon="chevron_right">chevron_right</span>
+</div>
+<!-- Empty Stall Slot -->
+<div class="bg-surface-dim/30 border-2 border-dotted border-outline-variant p-8 rounded-sm flex flex-col items-center justify-center text-center">
+<span class="material-symbols-outlined text-on-surface-variant text-4xl mb-2" data-icon="add_circle">add_circle</span>
+<p class="font-headline font-bold text-xs text-on-surface-variant uppercase">New Stall Available</p>
+<p class="text-[10px] text-on-surface-variant mt-1 italic">Purchase for 5000G</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual FAB (Only for main stable management actions) -->
+<button class="fixed bottom-8 right-8 bg-primary text-on-primary w-16 h-16 rounded-sm shadow-[0_6px_0_#1f5c00] flex items-center justify-center hover:translate-y-1 transition-all active:translate-y-1.5 active:shadow-none z-50">
+<span class="material-symbols-outlined text-3xl" data-icon="edit">edit</span>
+</button>
+</body></html>

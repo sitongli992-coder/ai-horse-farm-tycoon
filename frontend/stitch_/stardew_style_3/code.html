@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;700;900&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-variant": "#ebdcb9",
+                    "surface-container-highest": "#ebdcb9",
+                    "on-tertiary": "#fff0e7",
+                    "surface-tint": "#256900",
+                    "secondary-container": "#ffc5a5",
+                    "error": "#b02500",
+                    "on-background": "#352e1c",
+                    "tertiary-dim": "#7b4003",
+                    "inverse-on-surface": "#a79c84",
+                    "tertiary-fixed-dim": "#ef9e5d",
+                    "on-primary": "#d5ffbb",
+                    "inverse-primary": "#99f070",
+                    "secondary-dim": "#803d0a",
+                    "error-container": "#f95630",
+                    "on-secondary-fixed-variant": "#813e0b",
+                    "secondary-fixed": "#ffc5a5",
+                    "outline-variant": "#b7ac94",
+                    "surface-container-low": "#fdefd2",
+                    "tertiary-container": "#ffab69",
+                    "outline": "#7f7660",
+                    "surface-container": "#f5e7c8",
+                    "on-primary-fixed": "#154300",
+                    "surface-bright": "#fff5e5",
+                    "primary-fixed": "#99f070",
+                    "on-surface": "#352e1c",
+                    "on-error-container": "#520c00",
+                    "inverse-surface": "#130e02",
+                    "background": "#fff5e5",
+                    "surface-dim": "#e3d3af",
+                    "surface": "#fff5e5",
+                    "on-tertiary-fixed-variant": "#6a3500",
+                    "primary-dim": "#1f5c00",
+                    "on-tertiary-container": "#5d2e00",
+                    "on-secondary-fixed": "#582500",
+                    "tertiary": "#8a4b11",
+                    "surface-container-lowest": "#ffffff",
+                    "on-primary-container": "#1e5800",
+                    "surface-container-high": "#f0e1c1",
+                    "on-primary-fixed-variant": "#226300",
+                    "secondary-fixed-dim": "#ffb285",
+                    "on-tertiary-fixed": "#3e1d00",
+                    "error-dim": "#b92902",
+                    "on-secondary-container": "#763502",
+                    "primary": "#256900",
+                    "tertiary-fixed": "#ffab69",
+                    "secondary": "#8f4816",
+                    "primary-fixed-dim": "#8ce164",
+                    "on-secondary": "#fff0e9",
+                    "primary-container": "#99f070",
+                    "on-surface-variant": "#635b46",
+                    "on-error": "#ffefec"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Epilogue"],
+                    "body": ["Be Vietnam Pro"],
+                    "label": ["Epilogue"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .pixel-dotted-border {
+            border: 4px dotted #b7ac94;
+        }
+        .pixel-bg-pattern {
+            background-image: radial-gradient(#352e1c 1px, transparent 1px);
+            background-size: 4px 4px;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Anchor -->
+<header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center w-full px-6 py-4 bg-[#fdefd2] dark:bg-[#2c2619] border-b-4 border-dotted border-[#b7ac94]/20 shadow-none">
+<div class="text-2xl font-black text-[#352e1c] dark:text-[#f0e1c1] font-['Epilogue']">STABLE MASTER</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8 font-['Epilogue'] font-black tracking-tight text-lg uppercase">
+<a class="text-[#352e1c] dark:text-[#ebdcb9] hover:bg-[#ebdcb9] dark:hover:bg-[#352e1c] transition-all" href="#">Stables</a>
+<a class="text-[#256900] font-bold" href="#">Pasture</a>
+<a class="text-[#352e1c] dark:text-[#ebdcb9] hover:bg-[#ebdcb9] dark:hover:bg-[#352e1c] transition-all" href="#">Market</a>
+</nav>
+<div class="flex items-center gap-3">
+<button class="p-2 text-[#256900] dark:text-[#99f070] hover:bg-[#ebdcb9] transition-all active:translate-y-0.5 duration-75">
+<span class="material-symbols-outlined">payments</span>
+</button>
+<button class="p-2 text-[#256900] dark:text-[#99f070] hover:bg-[#ebdcb9] transition-all active:translate-y-0.5 duration-75">
+<span class="material-symbols-outlined">bolt</span>
+</button>
+<button class="p-2 text-[#256900] dark:text-[#99f070] hover:bg-[#ebdcb9] transition-all active:translate-y-0.5 duration-75">
+<span class="material-symbols-outlined">settings</span>
+</button>
+</div>
+</div>
+</header>
+<!-- Side Navigation Blueprint -->
+<aside class="hidden lg:flex flex-col h-screen w-72 fixed left-0 top-0 border-r-4 border-dotted border-[#b7ac94]/20 bg-[#fff5e5] dark:bg-[#1a160f] py-8 z-40 shadow-[10px_0_20px_rgba(53,46,28,0.03)] pt-24">
+<div class="px-6 mb-8 flex items-center gap-3">
+<div class="w-12 h-12 rounded-sm bg-surface-dim overflow-hidden ring-2 ring-primary-container">
+<img class="w-full h-full object-cover" data-alt="Stylized portrait of a pixel-art ranch owner with a straw hat and warm smile" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxfMf1w8g_O9ZadD5z092D7TiBI6pwvkGAMvrmX6Y_0A46Glk0JS-bt0cOqvX4GGRKql7disjWApqYdFOKdbUrDomkp9uZZbk8GXaL2btWVgrS2xNKrmnpMtrEVNKkzLTRBMsIvQm6ryYJyD29MyIXwUUswwa8TVV9kLiJhsuUnDf0n-gROe_l3Gj3KMWWHE4EpumGCUQPuXfVAEhMtnkKDmZVJ0lXQBIy5A0FkP3naRvx6PrZZtL0NufnkcWu6AYU6ruvQi62-3Bb"/>
+</div>
+<div>
+<h3 class="font-headline font-black text-on-surface text-sm uppercase tracking-wider">Green Valley</h3>
+<p class="text-xs text-on-surface-variant font-medium">Master Breeder</p>
+</div>
+</div>
+<nav class="flex-1 space-y-1">
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">home_storage</span>
+<span class="font-headline font-bold text-sm tracking-[0.05em] uppercase">Stables</span>
+</a>
+<a class="flex items-center gap-4 bg-[#256900] text-[#d5ffbb] rounded-sm p-4 mx-4 my-1 scale-[1.02] shadow-sm" href="#">
+<span class="material-symbols-outlined">grass</span>
+<span class="font-headline font-bold text-sm tracking-[0.05em] uppercase">Pasture</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">storefront</span>
+<span class="font-headline font-bold text-sm tracking-[0.05em] uppercase">Market</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="font-headline font-bold text-sm tracking-[0.05em] uppercase">Logbook</span>
+</a>
+<a class="flex items-center gap-4 text-[#352e1c] dark:text-[#ebdcb9] p-4 mx-4 my-1 hover:bg-[#f0e1c1] transition-transform duration-200" href="#">
+<span class="material-symbols-outlined">emoji_events</span>
+<span class="font-headline font-bold text-sm tracking-[0.05em] uppercase">Trophies</span>
+</a>
+</nav>
+<div class="px-6 mt-auto">
+<button class="w-full bg-primary text-on-primary font-headline font-black py-4 rounded-sm shadow-sm transition-all active:scale-95 uppercase tracking-widest text-xs">
+                Morning Chores
+            </button>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="lg:ml-72 pt-20 p-6 md:p-8">
+<!-- Panoramic Training Track -->
+<section class="relative w-full h-80 rounded-sm overflow-hidden mb-12 shadow-md">
+<img class="w-full h-full object-cover grayscale-[0.2] contrast-[1.1]" data-alt="Charming pixel-art landscape of a grassy horse training oval with white fences under a soft blue morning sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAEUoWi8_q7xgAHw8rArucQSET0jOymPsA5HVIUBN1DZ3qbopi5ABc0xv0sBQGi3E2QYNu9xM18OB-q1-77Z3TCayJ0cRc90evtWSVBrP5zUv2fhWe1I6RQyIMYHufbzVtA58UCwQepQvKDhdP8ABA4O2QlRvDf3KYgX1DUZvVVLPb66Yo42FFa3NINtMcmO8rOBzty6MpvdmeKdlCdR4b14ZwLNTTeGwK_eNaLZnkCO1YVINNlFYa7SsiauXe8kQnezkeK6vsTIs6p"/>
+<div class="absolute inset-0 bg-gradient-to-t from-on-surface/40 to-transparent"></div>
+<div class="absolute bottom-6 left-8">
+<span class="bg-primary-container text-on-primary-container px-3 py-1 text-[10px] font-headline font-black uppercase tracking-tighter mb-2 inline-block">Active Zone</span>
+<h1 class="text-4xl md:text-5xl font-headline font-black text-white uppercase tracking-tight">The North Track</h1>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Training Drills - Asymmetric Column -->
+<div class="lg:col-span-8 space-y-8">
+<header class="flex items-baseline justify-between mb-2">
+<h2 class="text-2xl font-headline font-black text-on-surface uppercase tracking-tight">Training Drills</h2>
+<p class="text-on-surface-variant font-medium text-sm">Choose today's focus</p>
+</header>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Drill Card 1: Sprint Intervals -->
+<div class="group relative bg-[#8a4b11] p-1 rounded-sm shadow-md transition-transform hover:scale-[1.01]">
+<div class="bg-[#7b4003] h-full p-6 border-2 border-[#ffab69]/30 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-[#ffab69] text-4xl">speed</span>
+<div class="bg-primary px-2 py-1 text-[10px] text-on-primary font-black uppercase">Beginner</div>
+</div>
+<div>
+<h3 class="text-[#fff0e7] font-headline font-bold text-xl uppercase mb-1">Sprint Intervals</h3>
+<p class="text-[#ffc5a5] text-sm leading-relaxed">Boost raw velocity through short, explosive bursts of speed along the straightaway.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center justify-between">
+<span class="text-[#ffab69] font-black text-xs uppercase tracking-tighter">15m Session</span>
+<button class="bg-[#ffab69] text-[#3e1d00] font-headline font-bold px-4 py-2 text-xs uppercase hover:bg-white transition-colors">Start Drill</button>
+</div>
+</div>
+</div>
+<!-- Drill Card 2: Oxer Drills -->
+<div class="group relative bg-[#8a4b11] p-1 rounded-sm shadow-md transition-transform hover:scale-[1.01]">
+<div class="bg-[#7b4003] h-full p-6 border-2 border-[#ffab69]/30 flex flex-col gap-4">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-[#ffab69] text-4xl">height</span>
+<div class="bg-secondary px-2 py-1 text-[10px] text-on-tertiary font-black uppercase">Intermediate</div>
+</div>
+<div>
+<h3 class="text-[#fff0e7] font-headline font-bold text-xl uppercase mb-1">Oxer Drills</h3>
+<p class="text-[#ffc5a5] text-sm leading-relaxed">Precision jumping over wide fences to improve launch power and mid-air stability.</p>
+</div>
+<div class="mt-auto pt-4 flex items-center justify-between">
+<span class="text-[#ffab69] font-black text-xs uppercase tracking-tighter">25m Session</span>
+<button class="bg-[#ffab69] text-[#3e1d00] font-headline font-bold px-4 py-2 text-xs uppercase hover:bg-white transition-colors">Start Drill</button>
+</div>
+</div>
+</div>
+</div>
+<!-- Potential Gains Section -->
+<div class="pixel-dotted-border bg-surface-container-low p-8 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-24 h-24 bg-primary/5 pixel-bg-pattern opacity-50"></div>
+<div class="relative z-10">
+<h3 class="font-headline font-black text-on-surface uppercase text-sm tracking-widest mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">trending_up</span>
+                            Potential Gains Estimate
+                        </h3>
+<div class="flex flex-wrap gap-x-12 gap-y-6">
+<div>
+<p class="text-[10px] font-headline font-bold uppercase text-on-surface-variant mb-1">Weekly Speed</p>
+<p class="text-3xl font-black text-primary tracking-tighter">+4.2 <span class="text-xs">PTS</span></p>
+</div>
+<div>
+<p class="text-[10px] font-headline font-bold uppercase text-on-surface-variant mb-1">Endurance</p>
+<p class="text-3xl font-black text-primary tracking-tighter">+1.8 <span class="text-xs">PTS</span></p>
+</div>
+<div>
+<p class="text-[10px] font-headline font-bold uppercase text-on-surface-variant mb-1">Success Rate</p>
+<p class="text-3xl font-black text-on-surface tracking-tighter">92%</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Stats Dashboard - Vertical Pillar -->
+<div class="lg:col-span-4">
+<div class="bg-surface-container-high rounded-sm p-8 shadow-sm h-full">
+<header class="mb-8">
+<div class="w-16 h-16 rounded-sm bg-surface-container-highest mb-4 flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl text-primary">padding</span>
+</div>
+<h2 class="text-xl font-headline font-black text-on-surface uppercase tracking-tight">Morning Star</h2>
+<p class="text-on-surface-variant text-xs font-medium uppercase tracking-widest">Level 14 Thoroughbred</p>
+</header>
+<div class="space-y-8">
+<!-- Speed Stat -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline font-bold text-xs uppercase tracking-widest text-on-surface">Speed</span>
+<span class="text-sm font-black text-primary">82/100</span>
+</div>
+<div class="h-4 bg-surface-dim p-0.5 rounded-sm">
+<div class="h-full bg-primary w-[82%] relative">
+<div class="absolute inset-0 pixel-bg-pattern opacity-20"></div>
+</div>
+</div>
+</div>
+<!-- Jump Stat -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline font-bold text-xs uppercase tracking-widest text-on-surface">Jump</span>
+<span class="text-sm font-black text-tertiary">65/100</span>
+</div>
+<div class="h-4 bg-surface-dim p-0.5 rounded-sm">
+<div class="h-full bg-tertiary w-[65%] relative">
+<div class="absolute inset-0 pixel-bg-pattern opacity-20"></div>
+</div>
+</div>
+</div>
+<!-- Endurance Stat -->
+<div>
+<div class="flex justify-between items-end mb-2">
+<span class="font-headline font-bold text-xs uppercase tracking-widest text-on-surface">Endurance</span>
+<span class="text-sm font-black text-secondary">41/100</span>
+</div>
+<div class="h-4 bg-surface-dim p-0.5 rounded-sm">
+<div class="h-full bg-secondary w-[41%] relative">
+<div class="absolute inset-0 pixel-bg-pattern opacity-20"></div>
+</div>
+</div>
+</div>
+</div>
+<div class="mt-12 pt-8 border-t-2 border-dotted border-outline-variant/30">
+<h4 class="font-headline font-bold text-[10px] uppercase text-on-surface-variant mb-4">Training History</h4>
+<div class="space-y-4">
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+<p class="text-xs font-medium text-on-surface">Sprint Drills <span class="text-on-surface-variant opacity-60">— 2h ago</span></p>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-2 h-2 rounded-full bg-surface-variant"></div>
+<p class="text-xs font-medium text-on-surface">Pasture Rest <span class="text-on-surface-variant opacity-60">— 6h ago</span></p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Mobile Navigation Shell -->
+<nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-[#fdefd2] border-t-4 border-dotted border-[#b7ac94]/20 flex justify-around items-center py-3">
+<button class="flex flex-col items-center gap-1 text-[#352e1c]">
+<span class="material-symbols-outlined">home_storage</span>
+<span class="text-[10px] font-headline font-bold uppercase">Stables</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#256900]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">grass</span>
+<span class="text-[10px] font-headline font-bold uppercase">Pasture</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#352e1c]">
+<span class="material-symbols-outlined">storefront</span>
+<span class="text-[10px] font-headline font-bold uppercase">Market</span>
+</button>
+<button class="flex flex-col items-center gap-1 text-[#352e1c]">
+<span class="material-symbols-outlined">menu_book</span>
+<span class="text-[10px] font-headline font-bold uppercase">Logs</span>
+</button>
+</nav>
+</body></html>
